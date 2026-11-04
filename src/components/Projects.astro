@@ -1,0 +1,58 @@
+---
+import type { CV } from '../data/cv';
+
+interface Props {
+  cv: CV;
+}
+
+const { cv } = Astro.props;
+---
+
+<section class="section" id="proyectos" aria-labelledby="projects-title">
+  <div class="section-head reveal">
+    <p class="eyebrow">{cv.labels.projects_eyebrow}</p>
+    <h2 id="projects-title">{cv.labels.projects_title}</h2>
+    <p class="section-subtitle">{cv.labels.projects_subtitle}</p>
+  </div>
+
+  <div class="project-filters reveal" role="group" aria-label={cv.labels.projects_title}>
+    {cv.project_filters.map((filter, index) => (
+      <button
+        type="button"
+        class:list={['filter-btn', index === 0 && 'is-active']}
+        data-filter={filter.value}
+        aria-pressed={index === 0 ? 'true' : 'false'}
+      >
+        {filter.label}
+      </button>
+    ))}
+  </div>
+
+  <div class="projects-grid" id="projects-grid" data-projects>
+    {cv.projects.map((project, index) => (
+      <article
+        class={`project-card reveal tone-${project.tone}`}
+        data-categories={project.categories.join(' ').toLowerCase()}
+        data-tilt
+        style={`--reveal-delay:${index * 60}ms`}
+      >
+        <div class="project-top">
+          <span class="project-icon" aria-hidden="true"><i class={`fa-solid ${project.icon}`}></i></span>
+          <span class="project-category">{project.categories.join(' · ')}</span>
+        </div>
+        <h3>{project.name}</h3>
+        <p>{project.description}</p>
+        <ul class="tag-list project-tags" role="list">
+          {project.tags.map((tag) => <li>{tag}</li>)}
+        </ul>
+        <a class="project-link" href={project.url} target="_blank" rel="noopener">
+          {cv.labels.projects_view}
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </article>
+    ))}
+  </div>
+
+  <p class="filter-empty" data-empty-state hidden>{cv.labels.projects_empty}</p>
+  <p class="sr-only" aria-live="polite" data-filter-status></p>
+</section>

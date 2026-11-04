@@ -1,0 +1,22 @@
+---
+import type { CV } from '../data/cv';
+
+interface Props {
+  cv: CV;
+}
+
+const { cv } = Astro.props;
+---
+
+<section class="stats" aria-label={cv.labels.stats_aria}>
+  <div class="stats-grid">
+    {cv.stats.map((stat, index) => (
+      <div class="stat reveal" style={`--reveal-delay:${index * 80}ms`}>
+        <span class="stat-value">
+          <span class="stat-number" data-count={stat.value}>{stat.value}</span><span class="stat-suffix">{stat.suffix}</span>
+        </span>
+        <span class="stat-label">{stat.label}</span>
+      </div>
+    ))}
+  </div>
+</section>

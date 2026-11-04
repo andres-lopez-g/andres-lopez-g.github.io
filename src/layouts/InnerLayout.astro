@@ -1,0 +1,32 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  title: string;
+  description: string;
+  eyebrow: string;
+  heading: string;
+  subtitle?: string;
+  lang: Lang;
+}
+
+const { title, description, eyebrow, heading, subtitle, lang } = Astro.props;
+---
+
+<BaseLayout title={title} description={description} lang={lang}>
+  <main id="main-content" class="inner-main">
+    <header class="page-hero">
+      <p class="eyebrow">{eyebrow}</p>
+      <h1>{heading}</h1>
+      {subtitle && <p class="page-hero-subtitle">{subtitle}</p>}
+      <slot name="actions" />
+    </header>
+
+    <div class="prose">
+      <slot />
+    </div>
+
+    <slot name="sections" />
+  </main>
+</BaseLayout>

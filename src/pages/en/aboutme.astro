@@ -1,0 +1,74 @@
+---
+import InnerLayout from '../../layouts/InnerLayout.astro';
+import Skills from '../../components/Skills.astro';
+import Experience from '../../components/Experience.astro';
+import Certifications from '../../components/Certifications.astro';
+import Contact from '../../components/Contact.astro';
+import { cvs } from '../../data/cv';
+
+const cv = cvs.en;
+const description = 'Professional profile, experience, education and certifications of Andrés Julián López González.';
+---
+
+<InnerLayout
+  title="About me · Andrés Julián López"
+  description={description}
+  eyebrow="Profile"
+  heading="About me"
+  subtitle="Computer Engineering, technical support and software development: the combination that defines me."
+  lang="en"
+>
+  <Fragment slot="actions">
+    <div class="cv-actions">
+      <a class="btn btn-primary" href="#solicitar-cv">
+        <i class="fa-regular fa-envelope-open" aria-hidden="true"></i> Request CV
+      </a>
+      <a class="btn btn-ghost" href={`mailto:${cv.email}`}>
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me
+      </a>
+      <a class="btn btn-ghost" href={cv.linkedin} target="_blank" rel="noopener">
+        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+      </a>
+    </div>
+  </Fragment>
+
+  {cv.about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+
+  <blockquote>{cv.about.quote}</blockquote>
+
+  <h2>Quick facts</h2>
+  <div class="cv-grid">
+    {cv.quick_facts.map((fact) => (
+      <div class="cv-card">
+        <h3><i class={`fa-solid ${fact.icon}`} aria-hidden="true"></i> {fact.label}</h3>
+        <p>{fact.value}</p>
+      </div>
+    ))}
+  </div>
+
+  <h2>Languages</h2>
+  <div class="cv-grid">
+    {cv.languages.map((language) => (
+      <div class="cv-card">
+        <h3>{language.name}</h3>
+        <p>{language.level}</p>
+        <span class="language-bar" role="img" aria-label={`${language.name}: ${language.level}`}>
+          <span style={`width:${language.percent}%`}></span>
+        </span>
+      </div>
+    ))}
+  </div>
+
+  <h2>Working practices</h2>
+  <p>
+    Scrum and agile methodologies, quality assurance (QA), technical documentation and collaborative work.
+    I enjoy explaining technical decisions and learning from other people's reviews.
+  </p>
+
+  <Fragment slot="sections">
+    <Skills cv={cv} />
+    <Experience cv={cv} />
+    <Certifications cv={cv} />
+    <Contact cv={cv} lang="en" />
+  </Fragment>
+</InnerLayout>

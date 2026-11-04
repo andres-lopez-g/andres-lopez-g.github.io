@@ -1,0 +1,30 @@
+---
+import type { CV } from '../data/cv';
+
+interface Props {
+  cv: CV;
+}
+
+const { cv } = Astro.props;
+---
+
+<section class="section" id="certificaciones" aria-labelledby="certs-title">
+  <div class="section-head reveal">
+    <p class="eyebrow">{cv.labels.certs_eyebrow}</p>
+    <h2 id="certs-title">{cv.labels.certs_title}</h2>
+    <p class="section-subtitle">{cv.labels.certs_subtitle}</p>
+  </div>
+
+  <ul class="certs-grid" role="list">
+    {cv.certifications.map((cert, index) => (
+      <li class="cert-card reveal" role="listitem" style={`--reveal-delay:${index * 55}ms`}>
+        <span class="cert-icon" aria-hidden="true"><i class={`fa-solid ${cert.icon}`}></i></span>
+        <div class="cert-body">
+          <h3>{cert.name}</h3>
+          <p class="cert-issuer">{cert.issuer}</p>
+        </div>
+        <span class="cert-year">{cert.year}</span>
+      </li>
+    ))}
+  </ul>
+</section>

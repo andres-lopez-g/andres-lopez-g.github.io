@@ -1,0 +1,39 @@
+---
+import type { CV } from '../data/cv';
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  cv: CV;
+  lang: Lang;
+}
+
+const { cv, lang } = Astro.props;
+---
+
+<section class="section" id="github" aria-labelledby="github-title">
+  <div class="section-head reveal">
+    <p class="eyebrow">{cv.labels.github_eyebrow}</p>
+    <h2 id="github-title">{cv.labels.github_title}</h2>
+    <p class="section-subtitle">{cv.labels.github_subtitle}</p>
+  </div>
+
+  <div
+    class="github-grid"
+    data-github-grid
+    data-user={cv.github_user}
+    data-lang={lang}
+    data-empty-label={cv.labels.github_empty}
+    data-retry-label={cv.labels.github_retry}
+    aria-live="polite"
+    aria-busy="true"
+  >
+    {Array.from({ length: 6 }).map(() => <div class="repo-card is-skeleton" aria-hidden="true"></div>)}
+  </div>
+
+  <div class="github-actions">
+    <a class="btn btn-ghost" href={cv.github} target="_blank" rel="noopener">
+      <i class="fa-brands fa-github" aria-hidden="true"></i>
+      {cv.labels.github_profile}
+    </a>
+  </div>
+</section>

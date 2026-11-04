@@ -1,13 +1,16 @@
-# project
-_site
-.sass-cache
-.vagrant
+# dependencies
+node_modules/
 
-# general
+# build output
+dist/
+.astro/
+
+# local env
+.env
+.env.*
+
+# OS / editor
 .DS_Store
 Thumbs.db
-ehthumbs.db
-
-Gemfile.lock
-
-beautiful-jekyll-theme-*.gem
+.vscode/
+.idea/

@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/Hero.astro';
+import Stats from '../../components/Stats.astro';
+import About from '../../components/About.astro';
+import Skills from '../../components/Skills.astro';
+import Projects from '../../components/Projects.astro';
+import Experience from '../../components/Experience.astro';
+import Certifications from '../../components/Certifications.astro';
+import GitHubActivity from '../../components/GitHubActivity.astro';
+import Contact from '../../components/Contact.astro';
+import { cvs } from '../../data/cv';
+
+const cv = cvs.en;
+const description = cv.summary.replace(/\s+/g, ' ').slice(0, 155);
+---
+
+<BaseLayout title="Andrés Julián López · Portfolio" description={description} lang="en">
+  <main id="main-content" class="portfolio-main">
+    <Hero cv={cv} lang="en" />
+    <Stats cv={cv} />
+    <About cv={cv} />
+    <Skills cv={cv} />
+    <Projects cv={cv} />
+    <Experience cv={cv} />
+    <Certifications cv={cv} />
+    <GitHubActivity cv={cv} lang="en" />
+    <Contact cv={cv} lang="en" />
+  </main>
+
+  <script>
+    import '../../scripts/portfolio';
+  </script>
+</BaseLayout>

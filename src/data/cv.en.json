@@ -1,0 +1,458 @@
+{
+  "name": "Andrés Julián López González",
+  "name_first": "Andrés Julián",
+  "name_last": "López González",
+  "short_name": "Andrés López",
+  "initials": "AL",
+  "role": "Computer Engineering Student",
+  "headline": "Full-Stack · IT · IoT",
+  "availability": "Open to internships and projects",
+  "location": "Rionegro, Antioquia, Colombia",
+  "email": "andresjlopezgo@hotmail.com",
+  "email_alt": "andres_lopez82192@elpoli.edu.co",
+  "phone": "+57 300 769 2405",
+  "whatsapp": "573007692405",
+  "linkedin": "https://www.linkedin.com/in/andr%C3%A9s-juli%C3%A1n-l%C3%B3pez-gonz%C3%A1lez-101366392",
+  "github": "https://github.com/andres-lopez-g",
+  "github_user": "andres-lopez-g",
+  "about_url": "/en/aboutme",
+  "summary": "Eighth-semester Computer Engineering student at Politécnico Colombiano \"Jaime Isaza Cadavid\", with hands-on experience managing the IT area of an electrical and electronics projects company and previous technical customer-service experience in English for the US market. I enjoy teamwork challenges, problem solving and delivering effective technical solutions. I complement my education with personal projects in full-stack development, IoT, algorithms and machine learning.",
+  "roles": [
+    "Computer Engineering Student",
+    "Full-stack Developer",
+    "Linux & cloud enthusiast",
+    "Automation · IoT · Machine Learning"
+  ],
+  "technologies": [
+    "Linux",
+    "Docker",
+    "AWS",
+    "Node.js",
+    "TypeScript",
+    "Python",
+    "PostgreSQL",
+    "MongoDB",
+    "React",
+    "ESP32",
+    "OpenCV",
+    "Git"
+  ],
+  "stats": [
+    {
+      "value": 6,
+      "suffix": "+",
+      "label": "Projects"
+    },
+    {
+      "value": 5,
+      "suffix": "",
+      "label": "Certifications"
+    },
+    {
+      "value": 3,
+      "suffix": "",
+      "label": "Roles"
+    },
+    {
+      "value": 7,
+      "suffix": "",
+      "label": "Languages"
+    }
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-graduation-cap",
+      "label": "Education",
+      "value": "Computer Engineering · 8th semester"
+    },
+    {
+      "icon": "fa-location-dot",
+      "label": "Location",
+      "value": "Rionegro, Antioquia"
+    },
+    {
+      "icon": "fa-language",
+      "label": "Languages",
+      "value": "ES native · EN B2+ · PT A2"
+    },
+    {
+      "icon": "fa-bullseye",
+      "label": "Focus",
+      "value": "Full-stack, cloud and IoT"
+    }
+  ],
+  "labels": {
+    "hero_projects": "View projects",
+    "hero_cv": "Request CV",
+    "hero_contact": "Let's talk",
+    "hero_scroll": "Explore my work",
+    "terminal_status": "open to opportunities",
+    "terminal_focus": "Backend · Cloud · Automation",
+    "stats_aria": "Professional summary",
+    "about_eyebrow": "About me",
+    "about_title": "Technology with purpose",
+    "about_subtitle": "Professional profile, education and what drives me.",
+    "about_cta": "See full background",
+    "quick_facts": "Quick facts",
+    "languages": "Languages",
+    "skills_eyebrow": "Stack",
+    "skills_title": "Tools I work with",
+    "skills_subtitle": "Technologies I use to build, automate and learn.",
+    "projects_eyebrow": "Portfolio",
+    "projects_title": "Featured projects",
+    "projects_subtitle": "A selection of what I have built between university and work.",
+    "projects_all": "All",
+    "projects_view": "View repository",
+    "projects_empty": "No projects in this category.",
+    "exp_eyebrow": "Background",
+    "exp_title": "Experience",
+    "exp_subtitle": "Roles where I applied technology, support and management.",
+    "education": "Education",
+    "certs_eyebrow": "Certifications",
+    "certs_title": "Continuous learning",
+    "certs_subtitle": "Recent credentials in data, Linux, agile practices and AI.",
+    "certs_count": "certifications",
+    "github_eyebrow": "Code",
+    "github_title": "GitHub activity",
+    "github_subtitle": "Public repositories updated recently.",
+    "github_profile": "View full profile",
+    "github_empty": "Repositories could not be loaded right now.",
+    "github_retry": "Retry",
+    "contact_eyebrow": "Contact",
+    "contact_title": "Shall we build something together?",
+    "contact_text": "I am open to internships, freelance projects and opportunities where I can contribute with software, data or infrastructure.",
+    "contact_email": "Email me",
+    "contact_copy": "Copy email",
+    "contact_copied": "Copied!",
+    "contact_linkedin": "LinkedIn",
+    "contact_cv": "Request CV",
+    "contact_location": "Location",
+    "contact_availability": "Availability",
+    "footer_built": "Built with Astro and plenty of coffee.",
+    "cv_request_title": "Request my CV",
+    "cv_request_text": "Leave your details and your email app will open with the message ready to send.",
+    "cv_request_name": "Name",
+    "cv_request_email": "Email",
+    "cv_request_message": "Message",
+    "cv_request_send": "Prepare email",
+    "cv_request_note": "You can also email me directly at",
+    "cv_request_default": "Hi Andrés, I would like to receive your CV for an opportunity."
+  },
+  "about": {
+    "paragraphs": [
+      "Eighth-semester Computer Engineering student at Politécnico Colombiano \"Jaime Isaza Cadavid\". I am interested in information technology and enjoy teamwork challenges, problem solving and delivering effective technical solutions.",
+      "I have managed the IT area of an electrical and electronics projects company and provided technical support and customer service in English for US-based customers. That mix of operations, communication and development is what I enjoy: understanding the real problem and solving it with simple tools.",
+      "In parallel I build full-stack, IoT, algorithms and machine learning projects. I am proactive and comfortable leading and contributing in collaborative environments."
+    ],
+    "quote": "I like turning real problems into simple, maintainable and well-documented systems."
+  },
+  "skills": [
+    {
+      "title": "Languages",
+      "icon": "fa-code",
+      "items": [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Java",
+        "Go",
+        "C++",
+        "SQL"
+      ]
+    },
+    {
+      "title": "Full-stack",
+      "icon": "fa-layer-group",
+      "items": [
+        "React",
+        "Node.js",
+        "Express",
+        "Tailwind CSS",
+        "Flask",
+        "REST"
+      ]
+    },
+    {
+      "title": "Databases",
+      "icon": "fa-database",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "Cassandra",
+        "Neo4j"
+      ]
+    },
+    {
+      "title": "Cloud & DevOps",
+      "icon": "fa-cloud",
+      "items": [
+        "AWS",
+        "Docker",
+        "Linux",
+        "Bash",
+        "Git",
+        "Vercel"
+      ]
+    },
+    {
+      "title": "IoT & Embedded",
+      "icon": "fa-microchip",
+      "items": [
+        "ESP32",
+        "MicroPython",
+        "DHT11",
+        "MQ-135",
+        "BMP180",
+        "ThingSpeak"
+      ]
+    },
+    {
+      "title": "AI & Data",
+      "icon": "fa-brain",
+      "items": [
+        "OpenCV",
+        "TensorFlow",
+        "Computer Vision",
+        "Machine Learning",
+        "QA"
+      ]
+    }
+  ],
+  "project_filters": [
+    {
+      "label": "All",
+      "value": "all"
+    },
+    {
+      "label": "Full-stack",
+      "value": "full-stack"
+    },
+    {
+      "label": "AI",
+      "value": "ia"
+    },
+    {
+      "label": "IoT",
+      "value": "iot"
+    },
+    {
+      "label": "C++",
+      "value": "c++"
+    },
+    {
+      "label": "Data",
+      "value": "datos"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AsisT",
+      "description": "Full-stack personal assistant with finance tracking and visual analytics, a Kanban planner and JWT authentication with rate limiting. Deployed on Vercel.",
+      "tags": [
+        "React 19",
+        "Node.js",
+        "PostgreSQL",
+        "Vercel"
+      ],
+      "categories": [
+        "Full-stack",
+        "IA"
+      ],
+      "url": "https://github.com/andres-lopez-g/AsisT",
+      "icon": "fa-wand-magic-sparkles",
+      "tone": "blue"
+    },
+    {
+      "name": "ESP32 Weather Station",
+      "description": "ESP32 and MicroPython weather station (DHT11, MQ-135, BMP180/BME180) publishing real-time environmental data to ThingSpeak.",
+      "tags": [
+        "ESP32",
+        "MicroPython",
+        "ThingSpeak",
+        "Sensors"
+      ],
+      "categories": [
+        "IoT",
+        "Datos"
+      ],
+      "url": "https://github.com/andres-lopez-g/esp32-meteorologia",
+      "icon": "fa-cloud-sun",
+      "tone": "cyan"
+    },
+    {
+      "name": "ML Face Censor",
+      "description": "Automatic face detection and censoring in images, video and real-time webcam streams. OpenCV with Haar Cascades and DNN models, a Flask interface and feedback-based tuning.",
+      "tags": [
+        "Python",
+        "OpenCV",
+        "Flask",
+        "DNN"
+      ],
+      "categories": [
+        "IA"
+      ],
+      "url": "https://github.com/andres-lopez-g/ml-face-censor",
+      "icon": "fa-user-shield",
+      "tone": "violet"
+    },
+    {
+      "name": "Huffman Compression",
+      "description": "File compressor built from scratch in C++17: Huffman algorithm, custom binary format (.HUB), compression statistics and cross-platform support.",
+      "tags": [
+        "C++17",
+        "Algorithms",
+        "Compression"
+      ],
+      "categories": [
+        "C++"
+      ],
+      "url": "https://github.com/andres-lopez-g/huffman-compression",
+      "icon": "fa-file-zipper",
+      "tone": "amber"
+    },
+    {
+      "name": "Polyglot persistence",
+      "description": "Social network built with PostgreSQL + Neo4j: stored procedures, views, integrity validations and idempotent migration from relational data to a graph model in Python.",
+      "tags": [
+        "PostgreSQL",
+        "Neo4j",
+        "Python"
+      ],
+      "categories": [
+        "Datos",
+        "Full-stack"
+      ],
+      "url": "https://github.com/andres-lopez-g/final-bdd2",
+      "icon": "fa-diagram-project",
+      "tone": "emerald"
+    },
+    {
+      "name": "CarScan",
+      "description": "Vehicle identification system powered by computer vision to automate registration and access control.",
+      "tags": [
+        "HTML",
+        "Computer Vision",
+        "IoT"
+      ],
+      "categories": [
+        "IA",
+        "IoT"
+      ],
+      "url": "https://github.com/andres-lopez-g/CarScan",
+      "icon": "fa-car",
+      "tone": "rose"
+    }
+  ],
+  "experience": [
+    {
+      "role": "IT Manager & Administrative Assistant",
+      "company": "AGConnect",
+      "period": "Sep. 2024 – Aug. 2025",
+      "location": "Rionegro, Antioquia",
+      "bullets": [
+        "Managed the company's IT area.",
+        "Full administrative management of electrical and electronics projects, including legal and engineering documentation and its presentation to government entities."
+      ],
+      "tags": [
+        "IT",
+        "Management",
+        "Documentation"
+      ]
+    },
+    {
+      "role": "Customer Service Representative",
+      "company": "Amazon",
+      "period": "Oct. 2023 – Mar. 2024",
+      "location": "Remote",
+      "bullets": [
+        "On-call customer service in English for US-based customers.",
+        "Technical support and resolution of customer incidents and queries."
+      ],
+      "tags": [
+        "Support",
+        "English",
+        "On-call"
+      ]
+    },
+    {
+      "role": "Salesman",
+      "company": "Comercializadora De Oriente JR",
+      "period": "Jan. 2023 – Oct. 2023",
+      "location": "Medellín, Antioquia",
+      "bullets": [
+        "On-site bilingual sales (English and Spanish) serving agriculture-related customers.",
+        "Hands-on field experience, especially with DJI drones."
+      ],
+      "tags": [
+        "Sales",
+        "Bilingual",
+        "Drones"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Computer Engineering",
+      "institution": "Politécnico Colombiano \"Jaime Isaza Cadavid\"",
+      "period": "Jun. 2022 – present · 8th semester",
+      "details": "Relevant coursework in Linux, IT management, relational and non-relational databases and agile methodologies."
+    },
+    {
+      "title": "High School Diploma",
+      "institution": "IE San Antonio",
+      "period": "Graduated in 2018 · GPA 4.0/5.0",
+      "details": "Science-oriented foundation with a focus on problem solving."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Introduction to AI Development",
+      "issuer": "BIG school",
+      "year": "2026",
+      "icon": "fa-robot"
+    },
+    {
+      "name": "Data Fundamentals",
+      "issuer": "IBM",
+      "year": "Dec. 2025",
+      "icon": "fa-chart-simple"
+    },
+    {
+      "name": "Registered Scrum Basics™",
+      "issuer": "Agile Education by Scrum Inc.™",
+      "year": "Dec. 2025",
+      "icon": "fa-people-group"
+    },
+    {
+      "name": "MongoDB for SQL Professionals",
+      "issuer": "MongoDB",
+      "year": "Nov. 2025",
+      "icon": "fa-database"
+    },
+    {
+      "name": "Linux Essentials",
+      "issuer": "Cisco Networking Academy",
+      "year": "Nov. 2025",
+      "icon": "fa-linux"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Spanish",
+      "level": "Native",
+      "percent": 100
+    },
+    {
+      "name": "English",
+      "level": "B2+",
+      "percent": 78
+    },
+    {
+      "name": "Portuguese",
+      "level": "A2",
+      "percent": 35
+    }
+  ]
+}

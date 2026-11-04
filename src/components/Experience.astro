@@ -1,0 +1,59 @@
+---
+import type { CV } from '../data/cv';
+
+interface Props {
+  cv: CV;
+}
+
+const { cv } = Astro.props;
+---
+
+<section class="section" id="experiencia" aria-labelledby="experience-title">
+  <div class="section-head reveal">
+    <p class="eyebrow">{cv.labels.exp_eyebrow}</p>
+    <h2 id="experience-title">{cv.labels.exp_title}</h2>
+    <p class="section-subtitle">{cv.labels.exp_subtitle}</p>
+  </div>
+
+  <div class="experience-grid">
+    <ol class="timeline" role="list">
+      {cv.experience.map((job, index) => (
+        <li class="timeline-item reveal" role="listitem" style={`--reveal-delay:${index * 70}ms`}>
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-card">
+            <div class="timeline-head">
+              <h3>{job.role}</h3>
+              <span class="timeline-period">{job.period}</span>
+            </div>
+            <p class="timeline-company">
+              {job.company}
+              <span class="timeline-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> {job.location}</span>
+            </p>
+            <ul class="timeline-bullets">
+              {job.bullets.map((bullet) => <li>{bullet}</li>)}
+            </ul>
+            <ul class="tag-list" role="list">
+              {job.tags.map((tag) => <li>{tag}</li>)}
+            </ul>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <aside class="experience-aside">
+      <div class="aside-card reveal">
+        <h3><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> {cv.labels.education}</h3>
+        <ul class="education-list">
+          {cv.education.map((item) => (
+            <li>
+              <h4>{item.title}</h4>
+              <p class="education-institution">{item.institution}</p>
+              <p class="education-period">{item.period}</p>
+              <p class="education-details">{item.details}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>

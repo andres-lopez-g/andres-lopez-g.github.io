@@ -1,0 +1,128 @@
+---
+import type { CV } from '../data/cv';
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  cv: CV;
+  lang: Lang;
+}
+
+const { cv, lang } = Astro.props;
+---
+
+<section class="hero" id="inicio" aria-labelledby="hero-name">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        {cv.availability}
+      </p>
+
+      <p class="hero-eyebrow">{cv.role} · {cv.headline}</p>
+      <h1 id="hero-name">
+        {cv.name_first}<br />
+        <span class="gradient-text">{cv.name_last}</span>
+      </h1>
+
+      <p class="hero-roles">
+        <span class="typed-role" data-roles={JSON.stringify(cv.roles)}>{cv.roles[0]}</span><span class="typed-caret" aria-hidden="true"></span>
+      </p>
+
+      <p class="hero-summary">{cv.summary}</p>
+
+      <div class="hero-cta" role="group" aria-label={cv.labels.hero_projects}>
+        <a href="#proyectos" class="btn btn-primary">
+          <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+          {cv.labels.hero_projects}
+        </a>
+        <a href="#solicitar-cv" class="btn btn-ghost">
+          <i class="fa-regular fa-envelope-open" aria-hidden="true"></i>
+          {cv.labels.hero_cv}
+        </a>
+        <a href="#contacto" class="btn btn-quiet">
+          {cv.labels.hero_contact}
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <ul class="hero-social" aria-label={lang === 'es' ? 'Redes' : 'Social links'}>
+        <li>
+          <a href={cv.github} target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href={cv.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href={`mailto:${cv.email}`} aria-label={lang === 'es' ? 'Correo electrónico' : 'Email'}>
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li class="hero-social-divider" aria-hidden="true"></li>
+        <li class="hero-location">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          {cv.location}
+        </li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="float-chip chip-linux">
+        <i class="fa-brands fa-linux"></i> Linux
+      </div>
+      <div class="float-chip chip-aws">
+        <i class="fa-brands fa-aws"></i> AWS
+      </div>
+      <div class="float-chip chip-docker">
+        <i class="fa-brands fa-docker"></i> Docker
+      </div>
+
+      <div class="terminal-card" data-tilt>
+        <div class="terminal-bar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+          <span class="terminal-title">andres@dev — ~/portfolio</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="t-prompt">➜</span> <span class="t-cmd">whoami</span></p>
+          <p class="t-out">{cv.short_name} <span class="t-muted">— {cv.role}</span></p>
+
+          <p><span class="t-prompt">➜</span> <span class="t-cmd">cat stack.txt</span></p>
+          <p class="t-out">
+            <span class="t-key">languages</span> TypeScript · Python · Go · C++<br />
+            <span class="t-key">backend</span>&nbsp;&nbsp; Node.js · Express · Flask<br />
+            <span class="t-key">data</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PostgreSQL · MongoDB · Neo4j
+          </p>
+
+          <p><span class="t-prompt">➜</span> <span class="t-cmd">echo $FOCUS</span></p>
+          <p class="t-out">{cv.labels.terminal_focus}</p>
+
+          <p><span class="t-prompt">➜</span> <span class="t-cmd">status --work</span></p>
+          <p class="t-out t-success">
+            <span class="status-dot"></span> {cv.labels.terminal_status}
+          </p>
+
+          <p class="t-line">
+            <span class="t-prompt">➜</span> <span class="t-cmd">_</span><span class="t-caret"></span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="scroll-hint">
+    <span class="scroll-mouse" aria-hidden="true"></span>
+    {cv.labels.hero_scroll}
+  </p>
+</section>
+
+<div class="tech-marquee" aria-hidden="true">
+  <div class="marquee-track">
+    {cv.technologies.map((tech) => <span>{tech}</span>)}
+    {cv.technologies.map((tech) => <span>{tech}</span>)}
+  </div>
+</div>

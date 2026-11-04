@@ -1,0 +1,62 @@
+---
+import type { CV } from '../data/cv';
+
+interface Props {
+  cv: CV;
+}
+
+const { cv } = Astro.props;
+---
+
+<section class="section" id="sobre-mi" aria-labelledby="about-title">
+  <div class="section-head reveal">
+    <p class="eyebrow">{cv.labels.about_eyebrow}</p>
+    <h2 id="about-title">{cv.labels.about_title}</h2>
+    <p class="section-subtitle">{cv.labels.about_subtitle}</p>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-copy reveal">
+      {cv.about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      <blockquote class="about-quote">{cv.about.quote}</blockquote>
+      <a class="text-link" href={cv.about_url}>
+        {cv.labels.about_cta}
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <div class="about-aside">
+      <div class="fact-card reveal">
+        <h3>{cv.labels.quick_facts}</h3>
+        <ul class="fact-list">
+          {cv.quick_facts.map((fact) => (
+            <li>
+              <span class="fact-icon" aria-hidden="true"><i class={`fa-solid ${fact.icon}`}></i></span>
+              <span>
+                <span class="fact-label">{fact.label}</span>
+                <span class="fact-value">{fact.value}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="fact-card reveal">
+        <h3>{cv.labels.languages}</h3>
+        <ul class="language-list">
+          {cv.languages.map((language) => (
+            <li>
+              <div class="language-head">
+                <span>{language.name}</span>
+                <span class="language-level">{language.level}</span>
+              </div>
+              <span class="language-bar" role="img" aria-label={`${language.name}: ${language.level}`}>
+                <span style={`width:${language.percent}%`}></span>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
